@@ -1,6 +1,6 @@
 # 📊 Sales Analytics Pipeline
 
-> An end-to-end data pipeline and reporting solution that transforms raw sales data into actionable business insights — powered by Python, SQL, Power BI, and Excel automation.
+> An end-to-end data pipeline and reporting solution that transforms raw sales data into actionable business insights - powered by Python, SQL, Power BI, and Excel automation.
 
 ---
 
@@ -8,7 +8,7 @@
 
 Sales teams often drown in raw transactional data with no clear visibility into what's driving profit, which segments are underperforming, or how operational costs are trending. Manual reporting is slow, error-prone, and inconsistent across teams.
 
-This project simulates a real-world analytics workflow — from raw data ingestion to executive-ready dashboards — solving exactly that problem.
+This project simulates a real-world analytics workflow - from raw data ingestion to executive-ready dashboards, solving exactly that problem.
 
 ---
 
@@ -91,7 +91,7 @@ Excel Automation                     Power BI Dashboard
 
 - **9,800+ records** processed and stored in a clean, queryable format
 - Reporting time cut by ~60% through Excel automation
-- Stakeholders can independently explore performance by segment, region, and time period through the Power BI dashboard — reducing ad-hoc analyst requests
+- Stakeholders can independently explore performance by segment, region, and time period through the Power BI dashboard - reducing ad-hoc analyst requests
 
 ---
 
@@ -155,7 +155,7 @@ python python/data_ingestion.py
 
 ## 📬 Contact
 
-**Nandana M K** — Data Analyst  
+**Nandana M K** - Data Analyst  
 📧 nandanamk2702@gmail.com  
 🔗 [LinkedIn](https://linkedin.com/in/nandanamk) | [GitHub](https://github.com/Nandana3)
 
